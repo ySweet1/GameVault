@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>GameVault</title>
+</head>
+<body>
+  <h1>GameVault</h1>
+  <form>
+    <label for="jogo"> Jogo</label>
+    <input type="text" id="jogo" placeholder="Nome do Jogo">
+
+    <label for="plataforma">Plataforma</label>
+    <select id="plataforma" required>
+      <option value="">Selecione...</option>
+      <option value="ps5">PS5</option>
+      <option value="pc">PC</option>
+      <option value="switch">Switch</option>
+      <option value="xbox">Xbox</option>
+    </select>
+
+    <label for="status">Status</label>
+    <select id="status" required>
+      <option value="" >Selecione...</option>
+      <option value="jogando">Jogando</option>
+      <option value="naFila">Na Fila</option>
+      <option value="dropado">Dropado</option>
+      <option value="zerado">Zerado</option>
+    </select>
+
+    <label for="nota">Nota</label>
+    <input type="number" min="0" max="10" id="nota" >
+
+    <label for="motivo">Motivo</label>
+    <textarea id="motivo" placeholder="Qual o motivo da nota?"></textarea>
+    <button type="submit">Adicionar</button>
+  </form>
+  <section id="lista">
+
+  </section>
+  <script src="app.js"></script>
+</body>
+</html>
