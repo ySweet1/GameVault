@@ -1,0 +1,62 @@
+*{
+  box-sizing: border-box;
+}
+
+:root {
+  --neon-roxo: #2B193D;
+  --rosa-shock: #FF5DA2;
+  --neon-azul: #00E5FF;
+}
+
+dialog {
+  padding: 24px;
+  border-radius: 12px;
+  border: none;
+}
+
+dialog[open]{
+  display:flex;
+  width: 300px;
+  height: 500px;
+  flex-direction: column;
+  gap: 8px;
+  background: linear-gradient(135deg, #1F2833, #45A29E);
+  border: 3px solid #2B193D;
+}
+
+dialog::backdrop {
+  background: rgba(0, 0, 0, 0.6);
+}
+
+form input,
+select,
+textarea {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 8px;
+  color: white;
+  padding: 2px;
+}
+
+::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+option {
+  background: #1F2833;
+  color: white;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background-color: transparent;
+}
+
+dialog .titulo-modal{
+  text-align: center;
+  color: var(--neon-roxo);
+  text-shadow: 0 0 8px var(--neon-roxo), 0 0 20px var(--neon-roxo);
+}
+

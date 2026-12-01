@@ -1,27 +1,3 @@
-const form = document.getElementById("formJogo");
-form.addEventListener("submit", function (event){
-  event.preventDefault();
-
-  const jogo = document.getElementById("jogo").value;
-  const plataforma = document.getElementById("plataforma").value;
-  const status = document.getElementById("status").value;
-  const nota = document.getElementById("nota").value;
-  const motivo = document.getElementById("motivo").value;
-
-  const novoJogo = {
-  jogo: jogo,
-  plataforma: plataforma,
-  status: status,
-  nota:Number(nota),
-  motivo: motivo,
-  };
-
-  jogos.push(novoJogo);
-  MostrarJogo();
-});
-
-const jogos = [];
-
 function MostrarJogo(){
   const lista = document.getElementById("lista");
   lista.innerHTML = "";
@@ -55,3 +31,43 @@ function MostrarJogo(){
     lista.appendChild(card);
   });
 }
+
+
+const form = document.getElementById("formJogo");
+form.addEventListener("submit", function (event){
+  event.preventDefault();
+
+  const jogo = document.getElementById("jogo").value;
+  const plataforma = document.getElementById("plataforma").value;
+  const status = document.getElementById("status").value;
+  const nota = document.getElementById("nota").value;
+  const motivo = document.getElementById("motivo").value;
+
+  const novoJogo = {
+  jogo: jogo,
+  plataforma: plataforma,
+  status: status,
+  nota:Number(nota),
+  motivo: motivo,
+  };
+
+  jogos.push(novoJogo);
+  MostrarJogo();
+
+  modal.close();
+  form.reset();
+});
+
+const jogos = [];
+
+const modal = document.getElementById("modal");
+const btnAbrir = document.getElementById("btnAbrir");
+const btnCancelar = document.getElementById("btnCancelar");
+
+btnAbrir.addEventListener("click", function () {
+  modal.showModal();
+});
+
+btnCancelar.addEventListener("click", function () {
+  modal.close();
+});
